@@ -211,3 +211,9 @@ Object.assign(window.SITE_TRANSLATIONS["fr"], {"Quantum time correlation functio
 Object.assign(window.SITE_TRANSLATIONS["ja"], {"Quantum time correlation functions": "量子時間相関関数", "Added Quantum time correlation functions notes": "量子時間相関関数のノートを追加"});
 Object.assign(window.SITE_TRANSLATIONS["zh"], {"Quantum time correlation functions": "量子时间关联函数", "Added Quantum time correlation functions notes": "添加量子时间关联函数笔记"});
 Object.assign(window.SITE_TRANSLATIONS["zh-Hant"], {"Quantum time correlation functions": "量子時間關聯函數", "Added Quantum time correlation functions notes": "新增量子時間關聯函數筆記"});
+
+// N25 Poincaré invariant theorem note.
+Object.assign(window.SITE_TRANSLATIONS["fr"], {"Poincaré invariant theorem": "Théorème de l’invariant de Poincaré", "Added Poincaré invariant theorem notes": "Ajout de la note sur le théorème de l’invariant de Poincaré"});
+Object.assign(window.SITE_TRANSLATIONS["ja"], {"Poincaré invariant theorem": "ポアンカレの積分不変量の定理", "Added Poincaré invariant theorem notes": "ポアンカレの積分不変量の定理のノートを追加"});
+Object.assign(window.SITE_TRANSLATIONS["zh"], {"Poincaré invariant theorem": "庞加莱积分不变量定理", "Added Poincaré invariant theorem notes": "添加庞加莱积分不变量定理笔记"});
+Object.assign(window.SITE_TRANSLATIONS["zh-Hant"], {"Poincaré invariant theorem": "龐加萊積分不變量定理", "Added Poincaré invariant theorem notes": "新增龐加萊積分不變量定理筆記"});
