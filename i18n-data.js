@@ -217,3 +217,12 @@ Object.assign(window.SITE_TRANSLATIONS["fr"], {"Poincaré invariant theorem": "T
 Object.assign(window.SITE_TRANSLATIONS["ja"], {"Poincaré invariant theorem": "ポアンカレの積分不変量の定理", "Added Poincaré invariant theorem notes": "ポアンカレの積分不変量の定理のノートを追加"});
 Object.assign(window.SITE_TRANSLATIONS["zh"], {"Poincaré invariant theorem": "庞加莱积分不变量定理", "Added Poincaré invariant theorem notes": "添加庞加莱积分不变量定理笔记"});
 Object.assign(window.SITE_TRANSLATIONS["zh-Hant"], {"Poincaré invariant theorem": "龐加萊積分不變量定理", "Added Poincaré invariant theorem notes": "新增龐加萊積分不變量定理筆記"});
+
+// Research interest on the home page.
+{
+  const intro = "Welcome to my corner of the internet. I am Bohaz, and I keep some of my maths and physics notes and the music I wrote here. I am also a researcher, interested in condensed phase dynamics.";
+  Object.assign(window.SITE_TRANSLATIONS.fr, { [intro]: "Bienvenue dans mon petit coin d’internet. Je suis Bohaz et je rassemble ici certaines de mes notes de mathématiques et de physique ainsi que la musique que j’ai écrite. Je suis également chercheur et je m’intéresse à la dynamique des phases condensées." });
+  Object.assign(window.SITE_TRANSLATIONS.ja, { [intro]: "インターネットの私の小さな場所へようこそ。Bohazです。ここには数学や物理のノートと、自分で書いた音楽を置いています。私は研究者でもあり、凝縮相のダイナミクスに関心があります。" });
+  Object.assign(window.SITE_TRANSLATIONS.zh, { [intro]: "欢迎来到我在互联网的一个小角落。我是 Bohaz，在这里分享我的一些数学和物理笔记，以及我创作的音乐。我也是一名研究者，对凝聚相动力学感兴趣。" });
+  Object.assign(window.SITE_TRANSLATIONS["zh-Hant"], { [intro]: "歡迎來到我在互聯網的一個小角落。我是 Bohaz，在這裡分享我的一些數學和物理筆記，以及我創作的音樂。我也是一名研究者，對凝聚相動力學感興趣。" });
+}
