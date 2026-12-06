@@ -226,3 +226,9 @@ Object.assign(window.SITE_TRANSLATIONS["zh-Hant"], {"Poincaré invariant theorem
   Object.assign(window.SITE_TRANSLATIONS.zh, { [intro]: "欢迎来到我在互联网的一个小角落。我是 Bohaz，在这里分享我的一些数学和物理笔记，以及我创作的音乐。我也是一名研究者，对凝聚相动力学感兴趣。" });
   Object.assign(window.SITE_TRANSLATIONS["zh-Hant"], { [intro]: "歡迎來到我在互聯網的一個小角落。我是 Bohaz，在這裡分享我的一些數學和物理筆記，以及我創作的音樂。我也是一名研究者，對凝聚相動力學感興趣。" });
 }
+
+// C26 shadow Hamiltonian note.
+Object.assign(window.SITE_TRANSLATIONS.fr, {"Shadow Hamiltonian": "Hamiltonien modifié", "Added Shadow Hamiltonian notes": "Ajout de la note sur le hamiltonien modifié"});
+Object.assign(window.SITE_TRANSLATIONS.ja, {"Shadow Hamiltonian": "シャドーハミルトニアン", "Added Shadow Hamiltonian notes": "シャドーハミルトニアンのノートを追加"});
+Object.assign(window.SITE_TRANSLATIONS.zh, {"Shadow Hamiltonian": "影子哈密顿量", "Added Shadow Hamiltonian notes": "添加影子哈密顿量笔记"});
+Object.assign(window.SITE_TRANSLATIONS["zh-Hant"], {"Shadow Hamiltonian": "影子哈密頓量", "Added Shadow Hamiltonian notes": "新增影子哈密頓量筆記"});

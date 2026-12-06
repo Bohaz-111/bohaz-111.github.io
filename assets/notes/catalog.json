@@ -248,6 +248,17 @@
     "url": "assets/notes/n25-poincare-invariant-theorem.pdf"
   },
   {
+    "number": 27,
+    "order": 26,
+    "label": "C26",
+    "title": "Shadow Hamiltonian",
+    "originalFilename": "C26_Shadow_Hamiltonian.pdf",
+    "pages": 2,
+    "bytes": 108797,
+    "sha256": "1e570071caa822698b2f475dab807bafae003f049dacec7b2f490a8f81a9b7c3",
+    "url": "assets/notes/c26-shadow-hamiltonian.pdf"
+  },
+  {
     "number": 21,
     "label": "Thesis",
     "title": "Nuclear Quantum Effects on the Phonons of Solid Hydrogen",
@@ -256,6 +267,6 @@
     "bytes": 19567344,
     "sha256": "2e9969aa8a0fe9796791901548af7522772372e01f7f34e2078873f94a6264d7",
     "url": "assets/thesis/ph2.pdf",
-    "order": 26
+    "order": 27
   }
 ]
