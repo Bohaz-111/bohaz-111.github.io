@@ -250,13 +250,13 @@
   {
     "number": 27,
     "order": 26,
-    "label": "C26",
+    "label": "N26",
     "title": "Shadow Hamiltonian",
-    "originalFilename": "C26_Shadow_Hamiltonian.pdf",
+    "originalFilename": "N26_Shadow_Hamiltonian.pdf",
     "pages": 2,
-    "bytes": 108797,
-    "sha256": "1e570071caa822698b2f475dab807bafae003f049dacec7b2f490a8f81a9b7c3",
-    "url": "assets/notes/c26-shadow-hamiltonian.pdf"
+    "bytes": 109362,
+    "sha256": "bf2dfb6bd35b2a4821ec75b5b8c6762cb399024d9ff8568b2c432cf504892768",
+    "url": "assets/notes/c26-shadow-hamiltonian.pdf?v=n26-20261207"
   },
   {
     "number": 21,

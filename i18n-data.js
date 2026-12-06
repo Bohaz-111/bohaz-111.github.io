@@ -232,3 +232,9 @@ Object.assign(window.SITE_TRANSLATIONS.fr, {"Shadow Hamiltonian": "Hamiltonien m
 Object.assign(window.SITE_TRANSLATIONS.ja, {"Shadow Hamiltonian": "シャドーハミルトニアン", "Added Shadow Hamiltonian notes": "シャドーハミルトニアンのノートを追加"});
 Object.assign(window.SITE_TRANSLATIONS.zh, {"Shadow Hamiltonian": "影子哈密顿量", "Added Shadow Hamiltonian notes": "添加影子哈密顿量笔记"});
 Object.assign(window.SITE_TRANSLATIONS["zh-Hant"], {"Shadow Hamiltonian": "影子哈密頓量", "Added Shadow Hamiltonian notes": "新增影子哈密頓量筆記"});
+
+// Updated shadow Hamiltonian note.
+Object.assign(window.SITE_TRANSLATIONS.fr, {"Updated Shadow Hamiltonian notes": "Mise à jour de la note sur le hamiltonien modifié"});
+Object.assign(window.SITE_TRANSLATIONS.ja, {"Updated Shadow Hamiltonian notes": "シャドーハミルトニアンのノートを更新"});
+Object.assign(window.SITE_TRANSLATIONS.zh, {"Updated Shadow Hamiltonian notes": "更新影子哈密顿量笔记"});
+Object.assign(window.SITE_TRANSLATIONS["zh-Hant"], {"Updated Shadow Hamiltonian notes": "更新影子哈密頓量筆記"});
