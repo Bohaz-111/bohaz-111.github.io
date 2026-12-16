@@ -238,3 +238,9 @@ Object.assign(window.SITE_TRANSLATIONS.fr, {"Updated Shadow Hamiltonian notes": 
 Object.assign(window.SITE_TRANSLATIONS.ja, {"Updated Shadow Hamiltonian notes": "シャドーハミルトニアンのノートを更新"});
 Object.assign(window.SITE_TRANSLATIONS.zh, {"Updated Shadow Hamiltonian notes": "更新影子哈密顿量笔记"});
 Object.assign(window.SITE_TRANSLATIONS["zh-Hant"], {"Updated Shadow Hamiltonian notes": "更新影子哈密頓量筆記"});
+
+// Publications section.
+Object.assign(window.SITE_TRANSLATIONS.fr, {"Publications":"Publications", "Nuclear quantum effects in the thermal conductivity of solid hydrogen":"Effets quantiques nucléaires sur la conductivité thermique de l’hydrogène solide", "Added a publication":"Publication ajoutée", "Open PDF":"Ouvrir le PDF"});
+Object.assign(window.SITE_TRANSLATIONS.ja, {"Publications":"論文", "Nuclear quantum effects in the thermal conductivity of solid hydrogen":"固体水素の熱伝導率における核量子効果", "Added a publication":"論文を追加", "Open PDF":"PDFを開く"});
+Object.assign(window.SITE_TRANSLATIONS.zh, {"Publications":"论文", "Nuclear quantum effects in the thermal conductivity of solid hydrogen":"固氢热导率中的核量子效应", "Added a publication":"添加论文", "Open PDF":"打开 PDF"});
+Object.assign(window.SITE_TRANSLATIONS["zh-Hant"], {"Publications":"論文", "Nuclear quantum effects in the thermal conductivity of solid hydrogen":"固氫熱導率中的核量子效應", "Added a publication":"新增論文", "Open PDF":"開啟 PDF"});

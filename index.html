@@ -7,11 +7,11 @@
   <link rel="icon" type="image/png" href="assets/sidebar-logo.png?v=bookmark-2026">
   <meta name="description" content="A quiet personal space for notes, sheet music, and contacts.">
   <title>Notes & Music</title>
-  <link rel="stylesheet" href="styles.css?v=home-updates-20261103">
+  <link rel="stylesheet" href="styles.css?v=publications-20261216">
   <link rel="stylesheet" href="score-viewer.css?v=page-gestures-2026">
-  <script src="i18n-data.js?v=n26-20261207" defer></script>
+  <script src="i18n-data.js?v=publications-20261216" defer></script>
   <script src="i18n.js?v=sidebar-language-2026" defer></script>
-  <script src="app.js?v=n26-20261207" defer></script>
+  <script src="app.js?v=publications-20261216" defer></script>
   <script src="score-viewer.js?v=page-gestures-2026" type="module"></script>
 </head>
 <body>
@@ -19,6 +19,7 @@
   <svg class="icon-defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
     <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></symbol>
     <symbol id="i-note" viewBox="0 0 24 24"><path d="M14 3H5a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V9zM14 3v6h6M8 13h8M8 17h6"/></symbol>
+    <symbol id="i-publications" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 1 4 17.5zm0 12A2.5 2.5 0 0 1 6.5 15H20M8 7h8M8 10h8"/></symbol>
     <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13M9 9l11-2"/><ellipse cx="6" cy="18" rx="3" ry="3"/><ellipse cx="17" cy="16" rx="3" ry="3"/></symbol>
     <symbol id="i-contact" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></symbol>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
@@ -34,6 +35,7 @@
     <nav aria-label="Main navigation">
       <a href="#home" class="nav-item active" aria-current="page"><svg class="icon"><use href="#i-home"/></svg><span>Home</span></a>
       <a href="#notes" class="nav-item"><svg class="icon"><use href="#i-note"/></svg><span>Notes</span></a>
+      <a href="#publications" class="nav-item"><svg class="icon"><use href="#i-publications"/></svg><span>Publications</span></a>
       <a href="#sheet-music" class="nav-item"><svg class="icon"><use href="#i-music"/></svg><span>Sheet Music</span></a>
       <a href="#contacts" class="nav-item"><svg class="icon"><use href="#i-contact"/></svg><span>Contacts</span></a>
     </nav>
@@ -45,6 +47,7 @@
       <section class="home-updates" aria-labelledby="home-updates-title">
         <h2 id="home-updates-title">Recent updates</h2>
         <ol class="home-update-list">
+          <li><time datetime="2026-12-16">2026-12-16</time><a href="#publications">Added a publication</a></li>
           <li><time datetime="2026-12-07">2026-12-07</time><a href="note.html?n=27">Updated Shadow Hamiltonian notes</a></li>
           <li><time datetime="2026-11-18">2026-11-18</time><a href="note.html?n=26">Added Poincaré invariant theorem notes</a></li>
           <li><time datetime="2026-11-14">2026-11-14</time><a href="note.html?n=25">Added Quantum time correlation functions notes</a></li>
@@ -63,6 +66,17 @@
     <section id="notes" class="page" hidden aria-labelledby="notes-title">
       <header class="page-heading"><div><h1 id="notes-title">Notes</h1><p>I try to write these notes in the most readable way possible, with the aim of teaching others. Please let me know if you find any errors or have simpler or clearer arguments for any part. Some of the wikipedia articles I edit are/will be based on these notes.</p></div></header>
       <section class="study-library" aria-label="Notes"><p id="study-status" class="storage-note" role="status">Loading your notes…</p><ol id="study-list" class="study-list"></ol></section>
+    </section>
+
+    <section id="publications" class="page" hidden aria-labelledby="publications-title">
+      <header class="page-heading"><h1 id="publications-title">Publications</h1></header>
+      <article class="publication">
+        <h2>Nuclear quantum effects in the thermal conductivity of solid hydrogen</h2>
+        <p class="publication-doi"><a href="https://doi.org/10.1063/5.0359195" target="_blank" rel="noopener noreferrer">DOI: 10.1063/5.0359195</a></p>
+        <p class="publication-authors">Hengtai Zheng, Zezhu Zeng, David E. Manolopoulos</p>
+        <p class="publication-journal"><i>J. Chem. Phys.</i> 165, 234106 (2026)</p>
+        <a class="button" href="assets/publications/solid-hydrogen-thermal-conductivity.pdf" target="_blank" rel="noopener noreferrer">Open PDF</a>
+      </article>
     </section>
 
     <section id="sheet-music" class="page" hidden aria-labelledby="music-title">

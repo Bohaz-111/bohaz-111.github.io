@@ -70,3 +70,11 @@ html .reader-title>p:last-child,html .reader-title .eyebrow,html .score-viewer-s
 .home-update-list time{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
 .home-update-list a:hover{text-decoration:underline;text-underline-offset:4px}
 @media(max-width:500px){#home .home-intro{padding-bottom:28px}.home-update-list li{grid-template-columns:90px minmax(0,1fr);gap:10px}}
+
+/* Publications */
+.publication{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:24px 0;max-width:74ch}
+.publication h2{font-size:var(--item-size);line-height:1.5;font-weight:600;margin:0 0 8px}
+.publication p{font-size:var(--control-size);line-height:1.65;margin:0 0 8px;overflow-wrap:anywhere}
+.publication-doi a{color:#596b55;text-decoration:underline;text-underline-offset:3px}
+.publication-authors,.publication-journal{color:var(--muted)}
+.publication .button{margin-top:12px}
