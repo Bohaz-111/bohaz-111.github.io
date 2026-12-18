@@ -259,6 +259,17 @@
     "url": "assets/notes/c26-shadow-hamiltonian.pdf?v=n26-20261207"
   },
   {
+    "number": 28,
+    "order": 27,
+    "label": "N27",
+    "title": "Langevin equation",
+    "originalFilename": "N27_Langevin_equation.pdf",
+    "pages": 5,
+    "bytes": 149251,
+    "sha256": "3f8a7bd3f92cb43cb1427a4d395f33cc9d60e8a6f4e6afdbe1988f6e116174ed",
+    "url": "assets/notes/n27-langevin-equation.pdf"
+  },
+  {
     "number": 21,
     "label": "Thesis",
     "title": "Nuclear Quantum Effects on the Phonons of Solid Hydrogen",
@@ -267,6 +278,6 @@
     "bytes": 19567344,
     "sha256": "2e9969aa8a0fe9796791901548af7522772372e01f7f34e2078873f94a6264d7",
     "url": "assets/thesis/ph2.pdf",
-    "order": 27
+    "order": 28
   }
 ]

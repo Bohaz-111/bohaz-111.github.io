@@ -244,3 +244,9 @@ Object.assign(window.SITE_TRANSLATIONS.fr, {"Publications":"Publications", "Nucl
 Object.assign(window.SITE_TRANSLATIONS.ja, {"Publications":"論文", "Nuclear quantum effects in the thermal conductivity of solid hydrogen":"固体水素の熱伝導率における核量子効果", "Added a publication":"論文を追加", "Open PDF":"PDFを開く"});
 Object.assign(window.SITE_TRANSLATIONS.zh, {"Publications":"论文", "Nuclear quantum effects in the thermal conductivity of solid hydrogen":"固氢热导率中的核量子效应", "Added a publication":"添加论文", "Open PDF":"打开 PDF"});
 Object.assign(window.SITE_TRANSLATIONS["zh-Hant"], {"Publications":"論文", "Nuclear quantum effects in the thermal conductivity of solid hydrogen":"固氫熱導率中的核量子效應", "Added a publication":"新增論文", "Open PDF":"開啟 PDF"});
+
+// N27 Langevin equation note.
+Object.assign(window.SITE_TRANSLATIONS.fr, {"Langevin equation":"Équation de Langevin", "Added Langevin equation notes":"Ajout de la note sur l’équation de Langevin"});
+Object.assign(window.SITE_TRANSLATIONS.ja, {"Langevin equation":"ランジュバン方程式", "Added Langevin equation notes":"ランジュバン方程式のノートを追加"});
+Object.assign(window.SITE_TRANSLATIONS.zh, {"Langevin equation":"朗之万方程", "Added Langevin equation notes":"添加朗之万方程笔记"});
+Object.assign(window.SITE_TRANSLATIONS["zh-Hant"], {"Langevin equation":"朗之萬方程", "Added Langevin equation notes":"新增朗之萬方程筆記"});
