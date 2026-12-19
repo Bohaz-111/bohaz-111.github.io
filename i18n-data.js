@@ -250,3 +250,9 @@ Object.assign(window.SITE_TRANSLATIONS.fr, {"Langevin equation":"Équation de La
 Object.assign(window.SITE_TRANSLATIONS.ja, {"Langevin equation":"ランジュバン方程式", "Added Langevin equation notes":"ランジュバン方程式のノートを追加"});
 Object.assign(window.SITE_TRANSLATIONS.zh, {"Langevin equation":"朗之万方程", "Added Langevin equation notes":"添加朗之万方程笔记"});
 Object.assign(window.SITE_TRANSLATIONS["zh-Hant"], {"Langevin equation":"朗之萬方程", "Added Langevin equation notes":"新增朗之萬方程筆記"});
+
+// Updated N27 note.
+Object.assign(window.SITE_TRANSLATIONS.fr, {"Updated Langevin equation notes":"Mise à jour de la note sur l’équation de Langevin"});
+Object.assign(window.SITE_TRANSLATIONS.ja, {"Updated Langevin equation notes":"ランジュバン方程式のノートを更新"});
+Object.assign(window.SITE_TRANSLATIONS.zh, {"Updated Langevin equation notes":"更新朗之万方程笔记"});
+Object.assign(window.SITE_TRANSLATIONS["zh-Hant"], {"Updated Langevin equation notes":"更新朗之萬方程筆記"});
