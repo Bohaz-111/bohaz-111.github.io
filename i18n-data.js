@@ -256,3 +256,9 @@ Object.assign(window.SITE_TRANSLATIONS.fr, {"Updated Langevin equation notes":"M
 Object.assign(window.SITE_TRANSLATIONS.ja, {"Updated Langevin equation notes":"ランジュバン方程式のノートを更新"});
 Object.assign(window.SITE_TRANSLATIONS.zh, {"Updated Langevin equation notes":"更新朗之万方程笔记"});
 Object.assign(window.SITE_TRANSLATIONS["zh-Hant"], {"Updated Langevin equation notes":"更新朗之萬方程筆記"});
+
+// N28 Bussi thermostat note.
+Object.assign(window.SITE_TRANSLATIONS.fr, {"Bussi thermostat":"Thermostat de Bussi", "Added Bussi thermostat notes":"Ajout de la note sur le thermostat de Bussi"});
+Object.assign(window.SITE_TRANSLATIONS.ja, {"Bussi thermostat":"ブッシーサーモスタット", "Added Bussi thermostat notes":"ブッシーサーモスタットのノートを追加"});
+Object.assign(window.SITE_TRANSLATIONS.zh, {"Bussi thermostat":"Bussi 恒温器", "Added Bussi thermostat notes":"添加 Bussi 恒温器笔记"});
+Object.assign(window.SITE_TRANSLATIONS["zh-Hant"], {"Bussi thermostat":"Bussi 恆溫器", "Added Bussi thermostat notes":"新增 Bussi 恆溫器筆記"});
