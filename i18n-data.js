@@ -262,3 +262,9 @@ Object.assign(window.SITE_TRANSLATIONS.fr, {"Bussi thermostat":"Thermostat de Bu
 Object.assign(window.SITE_TRANSLATIONS.ja, {"Bussi thermostat":"ブッシーサーモスタット", "Added Bussi thermostat notes":"ブッシーサーモスタットのノートを追加"});
 Object.assign(window.SITE_TRANSLATIONS.zh, {"Bussi thermostat":"Bussi 恒温器", "Added Bussi thermostat notes":"添加 Bussi 恒温器笔记"});
 Object.assign(window.SITE_TRANSLATIONS["zh-Hant"], {"Bussi thermostat":"Bussi 恆溫器", "Added Bussi thermostat notes":"新增 Bussi 恆溫器筆記"});
+
+// N28 title.
+Object.assign(window.SITE_TRANSLATIONS.fr, {"Stochastic velocity rescaling thermostat":"Thermostat par rééchelonnement stochastique des vitesses", "Added Stochastic velocity rescaling thermostat notes":"Ajout de la note sur le thermostat par rééchelonnement stochastique des vitesses"});
+Object.assign(window.SITE_TRANSLATIONS.ja, {"Stochastic velocity rescaling thermostat":"確率的速度再スケーリングサーモスタット", "Added Stochastic velocity rescaling thermostat notes":"確率的速度再スケーリングサーモスタットのノートを追加"});
+Object.assign(window.SITE_TRANSLATIONS.zh, {"Stochastic velocity rescaling thermostat":"随机速度重标度恒温器", "Added Stochastic velocity rescaling thermostat notes":"添加随机速度重标度恒温器笔记"});
+Object.assign(window.SITE_TRANSLATIONS["zh-Hant"], {"Stochastic velocity rescaling thermostat":"隨機速度重標度恆溫器", "Added Stochastic velocity rescaling thermostat notes":"新增隨機速度重標度恆溫器筆記"});

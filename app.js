@@ -17,7 +17,7 @@ async function loadStudyNotes() {
   const status = $('#study-status');
   status.textContent = 'Loading your notes…';
   try {
-    const response = await fetch('assets/notes/catalog.json?v=n28-20261229');
+    const response = await fetch('assets/notes/catalog.json?v=n28-title-20261229');
     if (!response.ok) throw new Error('Notes unavailable');
     studyNotes = (await response.json()).sort((a, b) => (a.order ?? a.number) - (b.order ?? b.number));
     const list = $('#study-list'); list.replaceChildren();
