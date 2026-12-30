@@ -281,6 +281,17 @@
     "url": "assets/notes/n28-bussi-thermostat.pdf"
   },
   {
+    "number": 30,
+    "order": 29,
+    "label": "N29",
+    "title": "Stochastic cell rescaling barostat",
+    "originalFilename": "N29_Stochastic_cell_rescaling_barostat.pdf",
+    "pages": 11,
+    "bytes": 198578,
+    "sha256": "4d38e2c8f659fdbac75cee7f7fd54ebf31df495d3c4395e9d16900e185011dbe",
+    "url": "assets/notes/n29-stochastic-cell-rescaling-barostat.pdf"
+  },
+  {
     "number": 21,
     "label": "Thesis",
     "title": "Nuclear Quantum Effects on the Phonons of Solid Hydrogen",
@@ -289,6 +300,6 @@
     "bytes": 19567344,
     "sha256": "2e9969aa8a0fe9796791901548af7522772372e01f7f34e2078873f94a6264d7",
     "url": "assets/thesis/ph2.pdf",
-    "order": 29
+    "order": 30
   }
 ]

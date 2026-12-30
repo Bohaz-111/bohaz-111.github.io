@@ -268,3 +268,9 @@ Object.assign(window.SITE_TRANSLATIONS.fr, {"Stochastic velocity rescaling therm
 Object.assign(window.SITE_TRANSLATIONS.ja, {"Stochastic velocity rescaling thermostat":"確率的速度再スケーリングサーモスタット", "Added Stochastic velocity rescaling thermostat notes":"確率的速度再スケーリングサーモスタットのノートを追加"});
 Object.assign(window.SITE_TRANSLATIONS.zh, {"Stochastic velocity rescaling thermostat":"随机速度重标度恒温器", "Added Stochastic velocity rescaling thermostat notes":"添加随机速度重标度恒温器笔记"});
 Object.assign(window.SITE_TRANSLATIONS["zh-Hant"], {"Stochastic velocity rescaling thermostat":"隨機速度重標度恆溫器", "Added Stochastic velocity rescaling thermostat notes":"新增隨機速度重標度恆溫器筆記"});
+
+// N29 stochastic cell rescaling barostat note.
+Object.assign(window.SITE_TRANSLATIONS.fr, {"Stochastic cell rescaling barostat":"Barostat par rééchelonnement stochastique de la cellule", "Added Stochastic cell rescaling barostat notes":"Ajout de la note sur le barostat par rééchelonnement stochastique de la cellule"});
+Object.assign(window.SITE_TRANSLATIONS.ja, {"Stochastic cell rescaling barostat":"確率的セル再スケーリングバロスタット", "Added Stochastic cell rescaling barostat notes":"確率的セル再スケーリングバロスタットのノートを追加"});
+Object.assign(window.SITE_TRANSLATIONS.zh, {"Stochastic cell rescaling barostat":"随机晶胞重标度压强控制器", "Added Stochastic cell rescaling barostat notes":"添加随机晶胞重标度压强控制器笔记"});
+Object.assign(window.SITE_TRANSLATIONS["zh-Hant"], {"Stochastic cell rescaling barostat":"隨機晶胞重標度壓強控制器", "Added Stochastic cell rescaling barostat notes":"新增隨機晶胞重標度壓強控制器筆記"});
