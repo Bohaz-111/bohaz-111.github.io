@@ -280,3 +280,9 @@ Object.assign(window.SITE_TRANSLATIONS.fr, {"Langevin piston barostat":"Barostat
 Object.assign(window.SITE_TRANSLATIONS.ja, {"Langevin piston barostat":"ランジュバンピストンバロスタット", "Added Langevin piston barostat notes":"ランジュバンピストンバロスタットのノートを追加"});
 Object.assign(window.SITE_TRANSLATIONS.zh, {"Langevin piston barostat":"朗之万活塞压强控制器", "Added Langevin piston barostat notes":"添加朗之万活塞压强控制器笔记"});
 Object.assign(window.SITE_TRANSLATIONS["zh-Hant"], {"Langevin piston barostat":"朗之萬活塞壓強控制器", "Added Langevin piston barostat notes":"新增朗之萬活塞壓強控制器筆記"});
+
+// N31 NPT from stochastic velocity rescaling note.
+Object.assign(window.SITE_TRANSLATIONS.fr, {"NPT from stochastic velocity rescaling":"Ensemble NPT par rééchelonnement stochastique des vitesses", "Added NPT from stochastic velocity rescaling notes":"Ajout de la note sur l’ensemble NPT par rééchelonnement stochastique des vitesses"});
+Object.assign(window.SITE_TRANSLATIONS.ja, {"NPT from stochastic velocity rescaling":"確率的速度再スケーリングによるNPT", "Added NPT from stochastic velocity rescaling notes":"確率的速度再スケーリングによるNPTのノートを追加"});
+Object.assign(window.SITE_TRANSLATIONS.zh, {"NPT from stochastic velocity rescaling":"通过随机速度重标度实现 NPT 系综", "Added NPT from stochastic velocity rescaling notes":"添加通过随机速度重标度实现 NPT 系综的笔记"});
+Object.assign(window.SITE_TRANSLATIONS["zh-Hant"], {"NPT from stochastic velocity rescaling":"透過隨機速度重標度實現 NPT 系綜", "Added NPT from stochastic velocity rescaling notes":"新增透過隨機速度重標度實現 NPT 系綜的筆記"});

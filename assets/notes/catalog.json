@@ -303,6 +303,17 @@
     "url": "assets/notes/n30-langevin-piston-barostat.pdf"
   },
   {
+    "number": 32,
+    "order": 31,
+    "label": "N31",
+    "title": "NPT from stochastic velocity rescaling",
+    "originalFilename": "N31_NPT_from_stochastic_velocity_rescaling.pdf",
+    "pages": 9,
+    "bytes": 201142,
+    "sha256": "18607a226fe230e780831aebf6759b48caa382088ad3f3e12307cbff995986f4",
+    "url": "assets/notes/n31-npt-from-stochastic-velocity-rescaling.pdf"
+  },
+  {
     "number": 21,
     "label": "Thesis",
     "title": "Nuclear Quantum Effects on the Phonons of Solid Hydrogen",
@@ -311,6 +322,6 @@
     "bytes": 19567344,
     "sha256": "2e9969aa8a0fe9796791901548af7522772372e01f7f34e2078873f94a6264d7",
     "url": "assets/thesis/ph2.pdf",
-    "order": 31
+    "order": 32
   }
 ]
