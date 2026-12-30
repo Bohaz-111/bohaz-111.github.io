@@ -274,3 +274,9 @@ Object.assign(window.SITE_TRANSLATIONS.fr, {"Stochastic cell rescaling barostat"
 Object.assign(window.SITE_TRANSLATIONS.ja, {"Stochastic cell rescaling barostat":"確率的セル再スケーリングバロスタット", "Added Stochastic cell rescaling barostat notes":"確率的セル再スケーリングバロスタットのノートを追加"});
 Object.assign(window.SITE_TRANSLATIONS.zh, {"Stochastic cell rescaling barostat":"随机晶胞重标度压强控制器", "Added Stochastic cell rescaling barostat notes":"添加随机晶胞重标度压强控制器笔记"});
 Object.assign(window.SITE_TRANSLATIONS["zh-Hant"], {"Stochastic cell rescaling barostat":"隨機晶胞重標度壓強控制器", "Added Stochastic cell rescaling barostat notes":"新增隨機晶胞重標度壓強控制器筆記"});
+
+// N30 Langevin piston barostat note.
+Object.assign(window.SITE_TRANSLATIONS.fr, {"Langevin piston barostat":"Barostat à piston de Langevin", "Added Langevin piston barostat notes":"Ajout de la note sur le barostat à piston de Langevin"});
+Object.assign(window.SITE_TRANSLATIONS.ja, {"Langevin piston barostat":"ランジュバンピストンバロスタット", "Added Langevin piston barostat notes":"ランジュバンピストンバロスタットのノートを追加"});
+Object.assign(window.SITE_TRANSLATIONS.zh, {"Langevin piston barostat":"朗之万活塞压强控制器", "Added Langevin piston barostat notes":"添加朗之万活塞压强控制器笔记"});
+Object.assign(window.SITE_TRANSLATIONS["zh-Hant"], {"Langevin piston barostat":"朗之萬活塞壓強控制器", "Added Langevin piston barostat notes":"新增朗之萬活塞壓強控制器筆記"});

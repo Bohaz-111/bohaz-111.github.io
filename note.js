@@ -94,7 +94,7 @@ async function loadNote() {
   get('reader-progress').hidden = true;
   get('reader-progress').value = 0;
   try {
-    const response = await fetch('assets/notes/catalog.json?v=n29-20261230');
+    const response = await fetch('assets/notes/catalog.json?v=n30-20261230');
     if (!response.ok) throw new Error('The notes could not be loaded.');
     const notes = (await response.json()).sort((a, b) => (a.order ?? a.number) - (b.order ?? b.number));
     const index = notes.findIndex(note => note.number === requested);

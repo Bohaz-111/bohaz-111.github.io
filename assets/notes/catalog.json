@@ -292,6 +292,17 @@
     "url": "assets/notes/n29-stochastic-cell-rescaling-barostat.pdf"
   },
   {
+    "number": 31,
+    "order": 30,
+    "label": "N30",
+    "title": "Langevin piston barostat",
+    "originalFilename": "N30_Langevin_piston_barostat.pdf",
+    "pages": 4,
+    "bytes": 172746,
+    "sha256": "1a488b0112539e923f36338d4a17af4fc3450901bcfa69a3782fafb4da96f5e3",
+    "url": "assets/notes/n30-langevin-piston-barostat.pdf"
+  },
+  {
     "number": 21,
     "label": "Thesis",
     "title": "Nuclear Quantum Effects on the Phonons of Solid Hydrogen",
@@ -300,6 +311,6 @@
     "bytes": 19567344,
     "sha256": "2e9969aa8a0fe9796791901548af7522772372e01f7f34e2078873f94a6264d7",
     "url": "assets/thesis/ph2.pdf",
-    "order": 30
+    "order": 31
   }
 ]
